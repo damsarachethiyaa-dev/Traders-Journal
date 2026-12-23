@@ -233,3 +233,7 @@ On your PC only, in `%APPDATA%\Traders Journal\data`. Journal notes, screenshots
 *Happy Trading! Manage your risk, follow your journal rules, and protect your edge.*
 
 </div>
+
+---
+
+Code released under the [MIT License](LICENSE).
